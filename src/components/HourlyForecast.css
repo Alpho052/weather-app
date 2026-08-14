@@ -1,0 +1,94 @@
+.hourly-forecast {
+  margin-bottom: 30px;
+}
+
+.hourly-forecast h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.hourly-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar but keep it scrollable */
+.hourly-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.hourly-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.hourly-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.hourly-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.hourly-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-align: center;
+  min-width: 100px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  animation: slideIn 0.5s ease;
+}
+
+.hourly-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hourly-time {
+  font-size: 14px;
+  opacity: 0.8;
+  margin: 0 0 8px 0;
+}
+
+.hourly-icon {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.hourly-temp {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.hourly-rain {
+  font-size: 12px;
+  opacity: 0.7;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .hourly-card {
+    min-width: 80px;
+    padding: 15px 10px;
+  }
+
+  .hourly-icon {
+    font-size: 28px;
+  }
+
+  .hourly-temp {
+    font-size: 16px;
+  }
+}

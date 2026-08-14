@@ -1,0 +1,32 @@
+.error-message {
+  background: rgba(255, 100, 100, 0.2);
+  border: 2px solid rgba(255, 100, 100, 0.5);
+  border-radius: 10px;
+  padding: 20px;
+  color: #ff6464;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  animation: slideIn 0.3s ease;
+}
+
+.error-icon {
+  font-size: 24px;
+  min-width: 24px;
+}
+
+.error-message p {
+  margin: 0;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .error-message {
+    padding: 15px;
+  }
+
+  .error-message p {
+    font-size: 14px;
+  }
+}
